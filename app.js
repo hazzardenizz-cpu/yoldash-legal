@@ -21,7 +21,7 @@ async function ensureLeaflet(){
 import { $, $$, esc, uuidLike } from './src/core/dom.js';
 import { localeMap, canPostTypes, canOfferTypes } from './src/core/config.js';
 import { state } from './src/core/state.js';
-import { translations } from './src/i18n/translations.js';
+import { translations } from './src/i18n/translations.js?v=20261212-inquiries';
 import {
   signUpWithEmail,
   signInWithEmail,
