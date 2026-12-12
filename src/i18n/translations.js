@@ -73,3 +73,33 @@ Object.assign(translations.en,{readRequestTimeout:'Loading data timed out. Check
 Object.assign(translations.fa,{sharedLocations:'موقعیت‌ها',sharedLocationsDesc:'موقعیت یک مکان را با نام و لینک Google Maps ثبت کنید تا پس از بررسی در اپ و وب قابل استفاده باشد.',addLocation:'افزودن موقعیت',locationSubmitIntro:'این موقعیت پس از تأیید مدیر، در اپ و وب Yoldash قابل استفاده می‌شود.',locationName:'نام موقعیت',locationNameHint:'مثلاً گمرک بازرگان',locationMapLink:'لینک Google Maps',locationMapLinkHint:'https://maps.google.com/...',locationPrivacyNote:'فقط مکان‌های عمومی یا تجاری را ثبت کنید؛ آدرس منزل، اطلاعات خصوصی یا موقعیت زندهٔ افراد را وارد نکنید.',submitLocation:'ارسال برای بررسی',locationSignInRequired:'برای افزودن موقعیت، ابتدا وارد حساب Yoldash شوید.',locationNameError:'نام موقعیت باید بین ۳ تا ۱۲۰ کاراکتر باشد.',locationMapLinkError:'یک لینک معتبر و امن Google Maps وارد کنید.',locationSubmitted:'موقعیت برای بررسی مدیر ارسال شد.',locationDuplicate:'این موقعیت قبلاً ثبت شده است.'});
 Object.assign(translations.tr,{sharedLocations:'Konumlar',sharedLocationsDesc:'Bir yeri adı ve Google Maps bağlantısıyla ekleyin; incelemeden sonra uygulama ve webde kullanılabilir.',addLocation:'Konum ekle',locationSubmitIntro:'Bu konum, yönetici onayından sonra Yoldash uygulamasında ve webde kullanılabilir.',locationName:'Konum adı',locationNameHint:'Örn. Bazargan Gümrüğü',locationMapLink:'Google Maps bağlantısı',locationMapLinkHint:'https://maps.google.com/...',locationPrivacyNote:'Yalnızca herkese açık veya ticari yerleri ekleyin; ev adresi, özel bilgi ya da kişilerin canlı konumunu girmeyin.',submitLocation:'İncelemeye gönder',locationSignInRequired:'Konum eklemek için önce Yoldash hesabınıza giriş yapın.',locationNameError:'Konum adı 3 ile 120 karakter arasında olmalıdır.',locationMapLinkError:'Geçerli ve güvenli bir Google Maps bağlantısı girin.',locationSubmitted:'Konum yönetici incelemesine gönderildi.',locationDuplicate:'Bu konum zaten eklenmiş.'});
 Object.assign(translations.en,{sharedLocations:'Locations',sharedLocationsDesc:'Add a place with its name and Google Maps link; it will be available in the app and web after review.',addLocation:'Add location',locationSubmitIntro:'This location will be available in the Yoldash app and web after administrator approval.',locationName:'Location name',locationNameHint:'For example, Bazargan Customs',locationMapLink:'Google Maps link',locationMapLinkHint:'https://maps.google.com/...',locationPrivacyNote:'Only submit public or commercial places. Do not enter a home address, private information, or a person’s live location.',submitLocation:'Submit for review',locationSignInRequired:'Sign in to your Yoldash account before adding a location.',locationNameError:'Location name must be between 3 and 120 characters.',locationMapLinkError:'Enter a valid, secure Google Maps link.',locationSubmitted:'Location submitted for administrator review.',locationDuplicate:'This location has already been submitted.'});
+
+
+// Official inquiry and border-system links.
+Object.assign(translations.fa,{
+  inquiries:'استعلام‌ها',
+  inquiriesKicker:'دسترسی به سامانه‌های رسمی',
+  inquiriesDesc:'برای پیگیری امور جاده‌ای، مالیات و نوبت‌دهی ناوگان در مرز از سامانه‌های رسمی استفاده کنید.',
+  roadViolationsInquiry:'استعلام تخلف و عوارض جاده‌ای',
+  foreignVehicleTaxInquiry:'استعلام مالیات خودروی خارجی',
+  borderTrafficFleetBooking:'سامانه مدیریت ترافیک و نوبت‌دهی ناوگان در مرز',
+  openOfficialSystem:'باز کردن سامانه رسمی'
+});
+Object.assign(translations.tr,{
+  inquiries:'Sorgulamalar',
+  inquiriesKicker:'Resmî sistemlere erişim',
+  inquiriesDesc:'Yol işlemleri, vergi ve sınırdaki filo randevuları için resmî sistemleri kullanın.',
+  roadViolationsInquiry:'Yol ihlali ve geçiş ücreti sorgulama',
+  foreignVehicleTaxInquiry:'Yabancı araç vergi sorgulama',
+  borderTrafficFleetBooking:'Sınırda filo trafik ve randevu yönetim sistemi',
+  openOfficialSystem:'Resmî sistemi aç'
+});
+Object.assign(translations.en,{
+  inquiries:'Inquiries',
+  inquiriesKicker:'Official system access',
+  inquiriesDesc:'Use official systems for road matters, tax and border fleet appointments.',
+  roadViolationsInquiry:'Road violations and toll inquiry',
+  foreignVehicleTaxInquiry:'Foreign vehicle tax inquiry',
+  borderTrafficFleetBooking:'Border fleet traffic and appointment management system',
+  openOfficialSystem:'Open official system'
+});
